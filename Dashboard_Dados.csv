@@ -1,0 +1,64 @@
+DASHBOARD DE VENDAS - GAME PASS SUBSCRIPTIONS
+Período: Janeiro - Novembro 2024
+Gerado em: 2026-01-20
+
+===== KPIs PRINCIPAIS =====
+Total de Subscribers,270
+Receita Total,R$ 8.450,00
+Receita Média por Subscriber,R$ 31,30
+Taxa de Auto-Renewal,52%
+Ticket Médio,R$ 31,30
+
+===== RECEITA POR PLANO =====
+Plano,Quantidade,Receita,Percentual
+Core,86,R$ 1.200,00,14%
+Standard,113,R$ 3.050,00,36%
+Ultimate,71,R$ 4.200,00,50%
+TOTAL,270,R$ 8.450,00,100%
+
+===== SUBSCRIBERS POR TIPO DE SUBSCRIPTION =====
+Tipo,Quantidade,Percentual
+Monthly,180,67%
+Quarterly,50,19%
+Annual,40,14%
+
+===== RECEITA MENSAL (TREND) =====
+Mês,Receita
+Janeiro,R$ 450,00
+Fevereiro,R$ 650,00
+Março,R$ 1.200,00
+Abril,R$ 1.100,00
+Maio,R$ 1.300,00
+Junho,R$ 1.150,00
+Julho,R$ 950,00
+Agosto,R$ 800,00
+Setembro,R$ 450,00
+Outubro,R$ 200,00
+Novembro,R$ 200,00
+
+===== PENETRAÇÃO DE ADD-ONS =====
+Add-on,Penetração
+EA Play,35%
+Minecraft Pass,45%
+Ambos,20%
+
+===== ANÁLISE DE AUTO-RENEWAL =====
+Status,Quantidade,Percentual
+Com Auto-Renewal,141,52%
+Sem Auto-Renewal,129,48%
+
+===== TOP 5 PLANOS POR RECEITA =====
+Ranking,Plano,Add-ons,Receita Média
+1,Ultimate + Ambos,2,R$ 62,00
+2,Ultimate + EA Play,1,R$ 50,00
+3,Standard + Minecraft,1,R$ 25,00
+4,Ultimate Simples,0,R$ 15,00
+5,Standard Simples,0,R$ 10,00
+
+===== DADOS DETALHADOS DE SUBSCRIBERS (Amostra) =====
+Subscriber ID,Name,Plan,Start Date,Auto Renewal,Subscription Price,Subscription Type,EA Play,Minecraft,Coupon,Total Value
+3231,João Silva,Ultimate,2024-01-01,Yes,R$ 15,00,Monthly,Yes,Yes,R$ 5,00,R$ 60,00
+3232,Maria Oliveira,Core,2024-01-15,No,R$ 5,00,Annual,No,No,R$ 0,00,R$ 5,00
+3233,Lucas Fernandes,Standard,2024-02-10,Yes,R$ 10,00,Quarterly,No,Yes,R$ 10,00,R$ 20,00
+3234,Ana Souza,Ultimate,2024-02-20,No,R$ 15,00,Monthly,Yes,Yes,R$ 3,00,R$ 62,00
+3235,Pedro Gonçalves,Core,2024-03-05,Yes,R$ 5,00,Monthly,No,No,R$ 1,00,R$ 4,00

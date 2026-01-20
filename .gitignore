@@ -1,0 +1,17 @@
+# Excel
+*.xlsx~
+~$*.xlsx
+*.xlsm
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Temporários
+*.tmp
+~*

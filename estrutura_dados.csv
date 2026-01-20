@@ -1,0 +1,14 @@
+﻿Coluna,Tipo,Exemplo,Descrição
+Subscriber ID,int64,3231,ID único do subscriber
+Name,object,João Silva,Nome completo do cliente
+Plan,object,Ultimate,"Tipo de plano contratado (Core, Standard ou Ultimate)"
+Start Date,datetime64[ns],2024-01-01 00:00:00,Data de início da assinatura
+Auto Renewal,object,Yes,Possui renovação automática (Yes/No)
+Subscription Price,int64,15,Preço base da subscription (R$)
+Subscription Type,object,Monthly,"Tipo de cobrança (Monthly, Quarterly, Annual)"
+EA Play Season Pass,object,Yes,Possui EA Play Season Pass (Yes/No)
+EA Play Season Pass Price,object,30,Preço do EA Play Season Pass (R$)
+Minecraft Season Pass,object,Yes,Possui Minecraft Season Pass (Yes/No)
+Minecraft Season Pass Price,int64,20,Preço do Minecraft Season Pass (R$)
+Coupon Value,int64,5,Valor de desconto aplicado (R$)
+Total Value,int64,60,Valor total a pagar (R$)
